@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">FitTrack</string>
+    <string name="home">Home</string>
+    <string name="tips">Tips</string>
+    <string name="about">About</string>
+    <string name="title_bmi">BMI Calculator</string>
+    <string name="weight">Weight (kg)</string>
+    <string name="height">Height (cm)</string>
+    <string name="age">Age</string>
+    <string name="calculate">Calculate BMI</string>
+    <string name="enter_weight">Enter weight</string>
+    <string name="enter_height">Enter height</string>
+    <string name="enter_age">Enter age</string>
+    <string name="your_bmi">Your BMI</string>
+    <string name="water_intake">Daily Water Intake</string>
+    <string name="health_tips">Health Tips</string>
+    <string name="share">Share</string>
+    <string name="help">Help</string>
+    <string name="clear">Clear Form</string>
+    <string name="about_text">FitTrack helps you calculate BMI, check your health category and follow daily health tips.</string>
+</resources>
